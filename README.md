@@ -12,7 +12,7 @@ Hello there! I'm Dumitru Luca
 
 Frontend Developer from Moldova 🇲🇩, now living in Seville, Spain 🇪🇸
 
--  :office: &nbsp;I am currently actively looking for job opportunities.
+-  :office: &nbsp;Ayesa Digital
 -  🔥 I develop for all platforms using Typescript
 -  👨‍💻 All of my projects are available at: **[lucadevelop.com](https://lucadevelop.com)**
 -  📫 How to reach me <a href="mailto:contact@lucadevelop.com">contact@lucadevelop.com</a>
@@ -241,7 +241,7 @@ Frontend Developer from Moldova 🇲🇩, now living in Seville, Spain 🇪🇸
   <tr>
     <td align="center" width="110" height="90">
       <a href="#lucadumitru-stack" >
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/GraphQL_Logo.svg/2048px-GraphQL_Logo.svg.png" width="36" height="36" alt="GraphQL" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/GraphQL_Logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" width="36" height="36" alt="GraphQL" />
       </a>
       <br>GraphQL
     </td>
